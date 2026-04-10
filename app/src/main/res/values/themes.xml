@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.NitriteAnalyzer" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/green_main</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorPrimaryContainer">@color/green_main</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+
+        <item name="colorSecondary">@color/green_main</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorControlActivated">@color/green_main</item>
+
+        <item name="android:statusBarColor">@color/green_main</item>
+
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.NitriteAnalyzer" parent="Base.Theme.NitriteAnalyzer" />
+
+</resources>

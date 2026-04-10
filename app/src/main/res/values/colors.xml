@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="blue_main">#55B9E9</color>
+    <color name="blue_main_dark">#2FA7DE</color>
+
+    <!-- 原 green_* 统一改成紫色主题 -->
+    <color name="green_main">#8B5CF6</color>
+    <color name="green_dark">#3F2D63</color>
+    <color name="green_bg">#F7F2FF</color>
+    <color name="green_stroke">#D0BCFF</color>
+    <color name="green_hint">#AA9BCF</color>
+    <color name="green_text_secondary">#6F648B</color>
+
+    <!-- 你后面单独用的新主题名也保留 -->
+    <color name="theme_primary">#D0BCFF</color>
+    <color name="theme_primary_dark">#B69DF8</color>
+    <color name="theme_on_primary">#1C1B1F</color>
+    <color name="theme_bg_soft">#F7F2FF</color>
+</resources>
